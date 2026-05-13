@@ -3,82 +3,128 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>我的个人主页</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, "Microsoft YaHei", sans-serif;
-      background: #f6f8fa;
-      color: #24292f;
-    }
-
-    .container {
-      max-width: 900px;
-      margin: 80px auto;
-      padding: 40px;
-      background: white;
-      border-radius: 12px;
-      box-shadow: 0 8px 24px rgba(140, 149, 159, 0.2);
-    }
-
-    h1 {
-      font-size: 40px;
-      margin-bottom: 10px;
-    }
-
-    .subtitle {
-      font-size: 20px;
-      color: #57606a;
-    }
-
-    .section {
-      margin-top: 36px;
-    }
-
-    a {
-      color: #0969da;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .project {
-      padding: 16px;
-      border: 1px solid #d0d7de;
-      border-radius: 8px;
-      margin-top: 12px;
-    }
-  </style>
+  <title>Your Name</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="container">
-    <h1>你好，我是Changyu-Li</h1>
-    <p class="subtitle">欢迎来到我的个人主页</p>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#home">Homepage</a>
+      <a href="#about">About Me</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#education">Educations</a>
+      <a href="#honors">Selected Honors and Awards</a>
+      <a href="#internships">Internships</a>
+    </nav>
+  </header>
 
-    <div class="section">
-      <h2>关于我</h2>
-      <p>
-        我是一名北大在读硕士研究生，正在学习AI。
+  <main id="home" class="page">
+    <aside class="profile">
+      <img class="avatar" src="assets/profile.svg" alt="Your profile photo">
+
+      <h1>Your Name</h1>
+      <p class="school">Your University</p>
+
+      <p class="quote">
+        So we beat on, boats against the current, borne back ceaselessly into the past.
       </p>
-    </div>
 
-    <div class="section">
-      <h2>我的项目</h2>
+      <ul class="contact-list">
+        <li><span aria-hidden="true">●</span> City, Country</li>
+        <li><span aria-hidden="true">✉</span> <a href="mailto:your_email@example.com">Email</a></li>
+        <li><span aria-hidden="true">◆</span> <a href="https://github.com/your-username">Github</a></li>
+        <li><span aria-hidden="true">■</span> <a href="#">Google Scholar</a></li>
+      </ul>
+    </aside>
 
-      <div class="project">
-        <h3>小组作业项目</h3>
-        <p>这是我的课程小组作业项目。</p>
-        <a href="https://github.com/你的用户名/group-homework">查看项目</a>
-      </div>
-    </div>
+    <section class="content">
+      <section id="about" class="intro">
+        <p>
+          I am an undergraduate student at <strong>Your School, Your University</strong>.
+          My interests include artificial intelligence, software engineering, data analysis,
+          and human-computer interaction.
+        </p>
+        <p>
+          This website records my projects, course work, publications, honors, and learning experience.
+          I am currently looking for research and internship opportunities.
+        </p>
+      </section>
 
-    <div class="section">
-      <h2>联系方式</h2>
-      <p>Email: lidudu127010@gmail.com</p>
-      <p>GitHub: <a href="https://github.com/Changyu-Ll">https://github.com/Changyu-Ll</a></p>
-    </div>
+      <section id="news" class="section">
+        <h2>🔥 News</h2>
+        <ul class="news-list">
+          <li><strong>2026.05:</strong> My personal homepage is online.</li>
+          <li><strong>2026.04:</strong> Group homework project has been uploaded to GitHub.</li>
+          <li><strong>2026.03:</strong> Started learning Git, GitHub Pages, and web development.</li>
+        </ul>
+      </section>
+
+      <section id="publications" class="section">
+        <h2>📝 Publications / Projects</h2>
+
+        <article class="publication">
+          <img src="assets/project-1.svg" alt="Project preview">
+          <div>
+            <h3>
+              <a href="https://github.com/your-username/group-homework">
+                Group Homework Project Title
+              </a>
+            </h3>
+            <p class="authors">Your Name, Teammate A, Teammate B</p>
+            <p>
+              A course project focused on data analysis, visualization, and report writing.
+              Replace this paragraph with your own project abstract.
+            </p>
+            <p class="links">
+              <a href="https://github.com/your-username/group-homework">Code</a>
+              <a href="#">Report</a>
+              <a href="#">Demo</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="publication">
+          <img src="assets/project-2.svg" alt="Project preview">
+          <div>
+            <h3>
+              <a href="#">Another Project Title</a>
+            </h3>
+            <p class="authors">Your Name, Collaborator A</p>
+            <p>
+              Add another paper, course project, competition project, or personal work here.
+            </p>
+            <p class="links">
+              <a href="#">Code</a>
+              <a href="#">Paper</a>
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section id="education" class="section">
+        <h2>🎓 Educations</h2>
+        <ul>
+          <li><strong>2024 - Present:</strong> Your Major, Your University</li>
+          <li><strong>2021 - 2024:</strong> Your Previous School or Program</li>
+        </ul>
+      </section>
+
+      <section id="honors" class="section">
+        <h2>🏆 Selected Honors and Awards</h2>
+        <ul>
+          <li><strong>2026:</strong> Scholarship / Award Name</li>
+          <li><strong>2025:</strong> Competition Prize / Honor Name</li>
+        </ul>
+      </section>
+
+      <section id="internships" class="section">
+        <h2>💼 Internships</h2>
+        <ul>
+          <li><strong>2026:</strong> Research Assistant / Software Engineer Intern, Organization Name</li>
+        </ul>
+      </section>
+    </section>
   </main>
 </body>
 </html>
